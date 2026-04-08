@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"mks.myworkspace.crm.controller","l":"HomeController"},{"p":"mks.myworkspace.crm.test","l":"HomeControllerTest"}];updateSearchResults();
