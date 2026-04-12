@@ -4,7 +4,7 @@ FROM tomcat:9.0
 RUN rm -rf /usr/local/tomcat/webapps/*
 
 # Copy file WAR của bạn
-COPY target/MyCRM.war /usr/local/tomcat/webapps/ROOT.war
+COPY dist/MyCRM.war /usr/local/tomcat/webapps/ROOT.war
 
 EXPOSE 8080
 
